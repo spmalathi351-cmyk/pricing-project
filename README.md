@@ -1,8 +1,8 @@
-💎 Responsive Product Pricing Cards
+💎**Responsive Product Pricing Cards**
 
 A Modern, Responsive & Interactive SaaS Pricing Page
 
-📌Project Overview
+📌## **Project Overview**
 
 The Responsive Product Pricing Cards project is a modern SaaS pricing page developed using HTML, CSS, and JavaScript.
 
@@ -234,8 +234,6 @@ GitHub: [@spmalathi351-cmyk](https://github.com/spmalathi351-cmyk)
 | Details | Information |
 |---|---|
 | Project Name | Responsive Product Pricing Cards |
-| Project Number | Project 03 |
-| Internship | InternCircle |
 | Project Type | Frontend Web Development |
 | Difficulty Level | Beginner to Intermediate |
 | Technologies | HTML, CSS, JavaScript |
